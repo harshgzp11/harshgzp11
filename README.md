@@ -57,12 +57,8 @@ I'm **Harsh Srivastava**, a Computer Science student who enjoys **building full-
 <br/><br/>
 
 <a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=harshgzp11&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=harshgzp11&theme=tokyonight&hide_border=true&border_radius=6" alt="GitHub Streak" />
 </a>
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshgzp11&theme=tokyonight" alt="GitHub Profile Activity Summary" />
 
 </div>
 
